@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-       <loc>https://www.tri-di.me/</loc>
-       <lastmod>2026-12-03T22:09:45+00:00</lastmod>
-       <priority>1.0000</priority>
+    <loc>https://www.tri-di.me/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image><image:loc>https://www.tri-di.me/assets/products/pendant-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.tri-di.me/assets/products/card-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.tri-di.me/assets/products/name-keychain-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.tri-di.me/assets/products/clicker-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.tri-di.me/assets/products/lantern-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.tri-di.me/assets/products/oneblade-1.jpg</image:loc></image:image>
   </url>
 </urlset>

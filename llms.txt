@@ -1,0 +1,54 @@
+# tri.di.me
+
+> tri.di.me is a 3D printing and 3D design business based in Skopje, North Macedonia. It prints customers' own 3D models, designs new models from an idea, sketch or photo, recreates broken or discontinued plastic parts (reverse engineering), and sells personalized and ready-made 3D-printed products. The website's customer-facing language is Macedonian.
+
+- Brand: tri.di.me (also written tridime, tri-di.me, @tri.di.me)
+- Category: 3D printing service, 3D design / 3D modeling, personalized 3D-printed products
+- Location and service area: Skopje, North Macedonia
+- Website: https://www.tri-di.me/ (single-page site, Macedonian)
+- Printer: Bambu Lab P2S with AMS 2 Pro (up to 4 colours in one model, depending on the print setup); build volume 256 × 256 × 256 mm; 0.4 mm nozzle as standard, optional 0.2 mm nozzle for finer detail; enclosed printer; nozzle up to 300 °C, bed up to 110 °C
+- Materials offered in the calculator: PLA and ASA
+
+## Services
+
+- 3D printing to order from a customer's STL file. The website calculator estimates a price in the browser (the file is not uploaded); final price is confirmed with the customer.
+- 3D design and modeling: from an idea, sketch, photo or description to a printable model, agreed with the customer before printing.
+- Custom product development: design, fit test print, final part in the chosen material and colour.
+- Reverse engineering: measuring and remodeling an existing or broken plastic part and printing it again, optionally reinforced.
+- Personalized 3D-printed products (name keychains, NFC business cards, lanterns, cookie cutters).
+
+## Products (prices in Macedonian denars, MKD)
+
+- O001 Keychains (Приврзоци): 250 MKD for 1 piece, decreasing with quantity to 60 MKD per piece from 100 pieces; optional NFC tag +15 MKD per piece
+- O002 2 mm card with built-in NFC chip (Картичка 2мм): 800 MKD for 1 piece down to 320 MKD per piece for 10; larger quantities on request
+- P002 Name keychain (Приврзок со име): 180 MKD
+- P001 Personalized lantern (Персонализиран лампион): 120 MKD
+- G001 Clicker (Кликер): 250–350 MKD
+- G002 Christmas cookie cutters, set of 5 (Новогодишни модли): 499 MKD
+- O003 Slava cookie cutters, set of 5 (Славски модли): 499 MKD
+- G003 Holder for Philips OneBlade (Држач за Philips OneBlade): 300 MKD
+
+## How to order
+
+Add products or a calculator quote to the cart on the website and send the prepared order by e-mail or WhatsApp, or copy the order text. There is no online payment; quantities, price and details are confirmed with the customer.
+
+## Contact
+
+- E-mail: hello.tridime@gmail.com
+- Phone, WhatsApp and Viber: +389 75 805 306
+
+## Website sections
+
+- [Home](https://www.tri-di.me/)
+- [Ready-made products](https://www.tri-di.me/#products)
+- [Price calculator for STL models](https://www.tri-di.me/#calculator)
+- [Your concept, our realization (custom design and reverse engineering)](https://www.tri-di.me/#concept)
+- [The 3D printer](https://www.tri-di.me/#printer)
+- [Contact](https://www.tri-di.me/#kontakt)
+
+## Social media
+
+- [Instagram](https://www.instagram.com/tri.di.me/)
+- [TikTok](https://www.tiktok.com/@tri.di.me)
+- [Facebook](https://www.facebook.com/share/19KVGfAuN4/)
+- [YouTube](https://www.youtube.com/@user-zo7jh6tm6e)

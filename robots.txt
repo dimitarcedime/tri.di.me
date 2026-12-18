@@ -1,3 +1,36 @@
+# robots.txt — www.tri-di.me
+# The whole public site (pages, CSS, JavaScript, images) may be crawled.
+
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI search and AI assistants fetching pages for a user's question
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# AI model training / Gemini grounding.
+# Allowed on purpose (owner's decision, Dec 2026): public pages may be used for AI training
+# and for grounding Gemini answers. To opt out of training only, change "Allow: /" to
+# "Disallow: /" in this block — search and AI-search crawlers above are not affected.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Allow: /
+
+# Everyone else
 User-agent: *
 Allow: /
 
